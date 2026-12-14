@@ -1,0 +1,5 @@
+/.bundle/
+/vendor/bundle
+.rspec_status
+coverage/
+tmp/
